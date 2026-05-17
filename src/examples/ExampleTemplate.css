@@ -1,0 +1,148 @@
+.example-container {
+    padding: 24px;
+    background: white;
+}
+
+.example-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.example-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.example-badge {
+    background: #667eea;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.example-description {
+    background: #f8f9fa;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #667eea;
+}
+
+.example-description p {
+    margin: 0;
+    line-height: 1.6;
+    color: #555;
+}
+
+.example-demo {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.example-demo h3 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.demo-result {
+    margin-top: 16px;
+    padding: 8px 12px;
+    background: #e8f5e9;
+    border-radius: 4px;
+    color: #2e7d32;
+}
+
+.example-code {
+    background: #1e1e1e;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+.example-code h3 {
+    padding: 12px 16px;
+    margin: 0;
+    background: #2d2d2d;
+    color: #f8f8f2;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #3d3d3d;
+}
+
+.example-code pre {
+    margin: 0;
+    padding: 16px;
+    overflow-x: auto;
+}
+
+.example-code code {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #f8f8f2;
+    background: transparent;
+    padding: 0;
+}
+
+.example-tip {
+    background: #fff3e0;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border-left: 4px solid #ff9800;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.example-tip strong {
+    color: #e65100;
+}
+
+button,
+.example-demo button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #5a67d8;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+input,
+.example-demo input,
+.example-demo textarea,
+.example-demo select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    margin: 0 4px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}

@@ -1,0 +1,221 @@
+.navigation-tabs {
+    background: white;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tabs-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.tabs-scroll {
+    flex: 1;
+    display: flex;
+    overflow-x: auto;
+    gap: 4px;
+    padding: 8px 0;
+    scrollbar-width: thin;
+}
+
+.tabs-scroll::-webkit-scrollbar {
+    height: 4px;
+}
+
+.tab-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.tab-button:hover {
+    background: #f0f0f0;
+}
+
+.tab-button.active {
+    background: #667eea;
+    color: white;
+}
+
+.tab-number {
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.1);
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 0.75rem;
+}
+
+.tab-button.active .tab-number {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.tab-title {
+    font-size: 0.85rem;
+}
+
+.tabs-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 16px;
+    border-left: 1px solid #e0e0e0;
+}
+
+.search-button {
+    background: #f5f5f5;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.search-button:hover {
+    background: #e0e0e0;
+}
+
+.mobile-select {
+    display: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: white;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.search-panel {
+    position: absolute;
+    top: 100%;
+    right: 20px;
+    width: 320px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 101;
+    animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.search-panel input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.search-panel input:focus {
+    border-color: #667eea;
+}
+
+.search-results {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.search-result-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.search-result-item:hover {
+    background: #f5f5f5;
+}
+
+.result-number {
+    background: #667eea;
+    color: white;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.result-title {
+    flex: 1;
+    font-size: 0.85rem;
+}
+
+.result-difficulty {
+    font-size: 0.7rem;
+    color: #888;
+}
+
+.search-no-results {
+    padding: 20px;
+    text-align: center;
+    color: #999;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 768px) {
+    .tab-title {
+        display: none;
+    }
+
+    .tabs-scroll {
+        flex: none;
+    }
+
+    .tab-button {
+        padding: 8px 12px;
+    }
+
+    .mobile-select {
+        display: block;
+    }
+
+    .search-button {
+        display: none;
+    }
+
+    .tabs-controls {
+        border-left: none;
+    }
+
+    .search-panel {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+    }
+}

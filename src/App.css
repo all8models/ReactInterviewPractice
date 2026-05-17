@@ -1,0 +1,98 @@
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.app-header h1 {
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+}
+
+.app-header p {
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+.app-main {
+    flex: 1;
+    padding: 24px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.example-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #e0e0e0;
+    flex-wrap: wrap;
+}
+
+.example-number {
+    background: #667eea;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.example-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.example-difficulty {
+    background: #f0f0f0;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.example-content {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.app-footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.85rem;
+    margin-top: 40px;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+    .app-main {
+        padding: 16px;
+    }
+
+    .example-info {
+        gap: 8px;
+    }
+
+    .example-title {
+        font-size: 1rem;
+    }
+
+    .app-header h1 {
+        font-size: 1.3rem;
+    }
+}
